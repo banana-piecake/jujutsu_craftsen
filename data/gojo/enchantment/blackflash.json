@@ -19,15 +19,15 @@
     "minecraft:post_attack": [
       {
         "requirements": {
-          "type": "minecraft:entity_properties",
           "entity": "attacker",
           "predicate": {
-            "effects": {
+            "minecraft:effects": {
               "minecraft:luck": {
                 "amplifier": 7
               }
             }
-          }
+          },
+          "condition": "minecraft:entity_properties"
         },
         "effect": {
           "type": "minecraft:run_function",
@@ -40,15 +40,15 @@
     "minecraft:knockback": [
       {
         "requirements": {
-          "type": "minecraft:entity_properties",
           "entity": "direct_attacker",
           "predicate": {
-            "effects": {
+            "minecraft:effects": {
               "minecraft:luck": {
                 "amplifier": 7
               }
             }
-          }
+          },
+          "condition": "minecraft:entity_properties"
         },
         "effect": {
           "type": "minecraft:add",
